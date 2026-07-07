@@ -1,0 +1,67 @@
+[
+  {
+    "id": "gr-2026-youthstem-001",
+    "title": "Youth STEM Access Grant 2026",
+    "funder": "The Brightpath Foundation",
+    "url": "https://example.org/grants/youth-stem-access-2026",
+    "snippet": "Up to $75,000 for 501(c)(3) organizations delivering after-school STEM education to underserved youth in California, Oregon, and Washington. Applications open now; rolling review with a hard deadline of 2026-08-15. Priority for programs serving low-income and rural communities. Indirect costs capped at 12%.",
+    "published_at": "2026-07-02",
+    "geography": ["US-CA", "US-OR", "US-WA"],
+    "amount_min_usd": 15000,
+    "amount_max_usd": 75000,
+    "deadline": "2026-08-15",
+    "eligibility": "Must be a registered 501(c)(3). Program must serve youth ages 8-18. Organizations with annual budgets under $2M encouraged to apply."
+  },
+  {
+    "id": "gr-2026-digitalequity-014",
+    "title": "Digital Equity Community Fund",
+    "funder": "Northstar Corporate Giving",
+    "url": "https://example.org/grants/digital-equity-2026",
+    "snippet": "$25,000 general operating support for nonprofits closing the digital divide through coding programs, device access, or broadband advocacy. National eligibility. Letters of inquiry due 2026-07-28.",
+    "published_at": "2026-07-03",
+    "geography": ["US"],
+    "amount_min_usd": 25000,
+    "amount_max_usd": 25000,
+    "deadline": "2026-07-28",
+    "eligibility": "501(c)(3) organizations only. Preference for grassroots organizations with budgets under $1.5M."
+  },
+  {
+    "id": "gr-2026-envjustice-207",
+    "title": "Environmental Justice Youth Corps Grant",
+    "funder": "Evergreen Trust",
+    "url": "https://example.org/grants/ej-youth-corps-2026",
+    "snippet": "$50,000 to fund youth-led environmental justice and green-jobs training. Open to organizations in the Pacific Northwest. Deadline 2026-09-30.",
+    "published_at": "2026-06-28",
+    "geography": ["US-OR", "US-WA"],
+    "amount_min_usd": 20000,
+    "amount_max_usd": 50000,
+    "deadline": "2026-09-30",
+    "eligibility": "501(c)(3) or fiscally sponsored. Must involve youth ages 16-24 in program design."
+  },
+  {
+    "id": "gr-2026-artscorp-055",
+    "title": "Metropolitan Arts Residency Program",
+    "funder": "City Arts Alliance",
+    "url": "https://example.org/grants/metro-arts-residency-2026",
+    "snippet": "$40,000 for professional artist residencies in New York City cultural institutions. Deadline 2026-08-01.",
+    "published_at": "2026-07-01",
+    "geography": ["US-NY"],
+    "amount_min_usd": 40000,
+    "amount_max_usd": 40000,
+    "deadline": "2026-08-01",
+    "eligibility": "Arts organizations based in New York City with a physical exhibition space."
+  },
+  {
+    "id": "gr-2026-stemgirls-119",
+    "title": "Girls in Technology Scholarship & Program Fund",
+    "funder": "Lumen Family Foundation",
+    "url": "https://example.org/grants/girls-in-tech-2026",
+    "snippet": "$100,000 over two years for programs increasing girls' participation in computer science and engineering. West Coast priority. Full proposals due 2026-08-22. Requires most recent 990 and a program logic model.",
+    "published_at": "2026-07-04",
+    "geography": ["US-CA", "US-OR", "US-WA", "US-NV"],
+    "amount_min_usd": 40000,
+    "amount_max_usd": 100000,
+    "deadline": "2026-08-22",
+    "eligibility": "501(c)(3) with at least two years of operating history running STEM programming for girls or nonbinary youth."
+  }
+]

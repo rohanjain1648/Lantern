@@ -1,0 +1,40 @@
+{
+  "name": "lantern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lantern — the autonomous grant-funding agent for small nonprofits, living in Slack.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node --enable-source-maps dist/index.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "mcp": "tsx src/mcp/org-knowledge-server.ts",
+    "seed": "tsx scripts/seed.ts",
+    "migrate": "tsx scripts/migrate.ts",
+    "discover": "tsx scripts/run-discovery.ts",
+    "eval": "tsx eval/run-eval.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@slack/bolt": "^4.2.0",
+    "@slack/types": "^2.22.0",
+    "dotenv": "^16.4.7",
+    "groq-sdk": "^0.9.1",
+    "node-cron": "^3.0.3",
+    "pg": "^8.13.1",
+    "pino": "^9.5.0",
+    "pino-pretty": "^13.0.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/node-cron": "^3.0.11",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

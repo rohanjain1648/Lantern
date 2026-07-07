@@ -1,0 +1,22 @@
+# Postgres 16 with the pgvector extension preinstalled.
+# `docker compose up -d` then `npm run migrate && npm run seed`.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: lantern-db
+    environment:
+      POSTGRES_USER: lantern
+      POSTGRES_PASSWORD: lantern
+      POSTGRES_DB: lantern
+    ports:
+      - "5432:5432"
+    volumes:
+      - lantern-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lantern -d lantern"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  lantern-pgdata:
